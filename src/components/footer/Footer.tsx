@@ -1,9 +1,7 @@
 import { guideLinks, quickLinks, snsLinks } from "../../data/footer";
 import FooterGuideLink from "./FooterGuideLink";
-import FooterLogoLink from "./FooterLogoLink";
 import FooterQuickLink from "./FooterQuickLink";
 import SnsLink from "./SnsLink";
-import TermsLink from "./TermsLink";
 
 function Footer() {
   return (
