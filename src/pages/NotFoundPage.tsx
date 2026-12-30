@@ -1,11 +1,15 @@
 import { Link } from "react-router";
 import EmptyMessage from "../components/common/EmptyMessage";
 
-function NotFoundPage() {
+type NotFoundPageProps = {
+  message?: string;
+};
+
+function NotFoundPage({ message = "데이터가 없어요." }: NotFoundPageProps) {
   return (
     <main className="pt-header">
       <div className="flex flex-col items-center gap-6 py-40">
-        <EmptyMessage message="이 산이 아닌가벼. 돌아가슈." />
+        <EmptyMessage message={message} />
         <Link
           to="/"
           className="flex h-10 items-center rounded-sm bg-detail-text
